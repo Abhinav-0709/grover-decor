@@ -1,5 +1,5 @@
 import { ArrowRight } from 'react-feather';
-import AnimatedSection from './AnimatedSection';
+// import AnimatedSection from './AnimatedSection';
 
 const productImages = {
     tiles: "https://images.pexels.com/photos/7828307/pexels-photo-7828307.jpeg",
@@ -27,7 +27,7 @@ const productData = [
 
 const Products = () => {
     return (
-        <AnimatedSection id="shop" className="w-full py-32">
+        <section id="shop" className="w-full py-32">
             <div className="max-w-screen-xl mx-auto px-4">
 
                 <h2 className="font-serif text-6xl font-medium text-dark-charcoal text-center mb-20">
@@ -57,7 +57,7 @@ const Products = () => {
                 </div>
 
             </div>
-        </AnimatedSection>
+        </section>
     );
 };
 
